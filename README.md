@@ -1,5 +1,7 @@
 # Shop Assistant
 
+**Demo video:** [Watch the 48-second demo](https://youtu.be/QAQsvfHV96g)
+
 A small AI helper that answers customers' questions for a shop, using only the shop's own FAQ.
 
 ## What it does
